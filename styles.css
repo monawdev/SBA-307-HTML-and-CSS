@@ -1,0 +1,87 @@
+/* Selector 1: element */
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+}
+
+/* Selector 2: class */
+.highlight {
+    color: green;
+}
+
+/* Selector 3: id */
+#main-title {
+    color: darkblue;
+}
+
+/* Selector 4: descendant */
+ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Selector 5: hover */
+a:hover {
+    color: yellow;
+}
+
+/* Navbar */
+ul {
+    list-style-type: none;
+    background-color: #333;
+    overflow: hidden;
+}
+
+li {
+    float: left;
+    padding: 10px;
+}
+
+/* Flexbox */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Animation 1 */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+h1 {
+    animation: fadeIn 2s;
+}
+
+/* Animation 2 */
+@keyframes move {
+    from {
+        margin-left: 0px;
+    }
+
+    to {
+        margin-left: 50px;
+    }
+}
+
+img {
+    animation: move 3s infinite alternate;
+}
+
+.login-btn {
+    background-color: #4CAF50;
+    border-radius: 0px;
+}
+
+.pfp {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    object-fit: cover;
+}
